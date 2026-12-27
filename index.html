@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 研究报告</title>
+<style>
+:root { --ink:#18212b; --muted:#5d6b7a; --line:#dbe3ec; --bg:#f4f6fa; --card:#fff; --blue:#246bd6; --deep:#0e1c2e; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; line-height:1.75; }
+.hero { background:linear-gradient(135deg,#0d1a2a 0%,#173552 60%,#1e4f80 100%); color:#eef4ff; padding:44px 0 36px; }
+.wrap { width:min(900px, calc(100% - 36px)); margin:0 auto; }
+.hero h1 { margin:0 0 8px; font-size:32px; }
+.hero p { margin:0; color:#c8dcf5; }
+main { background:var(--card); margin:22px auto 60px; padding:30px 34px 40px; border-radius:14px; box-shadow:0 8px 28px rgba(15,30,50,.08); }
+.card { border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin:0 0 16px; }
+h2 { margin:0 0 8px; font-size:21px; }
+p { margin:7px 0; }
+.meta { color:var(--muted); font-size:13px; }
+a { color:var(--blue); text-decoration:none; }
+a:hover { text-decoration:underline; }
+.actions { margin-top:14px; display:flex; gap:14px; flex-wrap:wrap; }
+.button { display:inline-block; background:var(--blue); color:#fff; padding:9px 15px; border-radius:8px; }
+.button.secondary { background:#edf4ff; color:#1454a8; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="wrap">
+    <h1>AI 研究报告</h1>
+    <p>可公网访问的完整报告归档</p>
+  </div>
+</div>
+<main class="wrap">
+  <article class="card">
+    <h2>DSH / Codex / Claude 的 Harness 有何特色？为何同样模型比千问办公效果更好？</h2>
+    <p class="meta">2026-12-27 · Harness 对比调研</p>
+    <p>对比 DSH、Codex CLI、Claude Code 与千问办公的 harness 设计、上下文工程、工具闭环、权限与多 Agent 编排，并解释同模型结果差异。</p>
+    <div class="actions">
+      <a class="button" href="reports/harness-dsh-codex-claude-vs-qwenwork-2026-12-27.html">打开完整报告</a>
+      <a class="button secondary" href="reports/harness-dsh-codex-claude-vs-qwenwork-2026-12-27.md">查看 Markdown 原文</a>
+    </div>
+  </article>
+</main>
+</body>
+</html>
